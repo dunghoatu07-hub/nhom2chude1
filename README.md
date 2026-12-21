@@ -1,6 +1,6 @@
 # SIÊU THỊ MINI VÀ KHUYẾN MÃI
 
-**Bài tập lớn cuối kỳ – Lập trình hướng đối tượng ([Mã học phần])**
+**Bài tập lớn cuối kỳ – Lập trình hướng đối tượng 
 
 - Trường:Đại học Sư phạm Hà Nội 2
 - Lớp: K51A CNTT
