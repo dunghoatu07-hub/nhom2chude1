@@ -4,7 +4,7 @@
 
 - Trường:Đại học Sư phạm Hà Nội 2
 - Lớp: K51A CNTT
-- Nhóm thực hiện: Nhóm 1
+- Nhóm thực hiện: Nhóm 2
 - Chủ đề: Siêu thị mini và khuyến mãi
 - Ngôn ngữ: C++ (C++98 trở lên)
 - Repository: https://github.com/dunghoatu07-hub/nhom2chude1
