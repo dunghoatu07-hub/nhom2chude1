@@ -1,7 +1,8 @@
 #include <iostream>
 #include "CuaHang.h"
-#include "NhapLieu.h"
+using namespace std;
 
+// ======================= main =======================
 int main() {
     CuaHang ch;
     while (true) {
